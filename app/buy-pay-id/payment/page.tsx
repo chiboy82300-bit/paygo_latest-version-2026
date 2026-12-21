@@ -30,7 +30,7 @@ export default function PaymentPage() {
   }
 
   const handleCopyAccountNumber = () => {
-    navigator.clipboard.writeText("2081431236")
+    navigator.clipboard.writeText("1050167496")
     setCopiedAccount(true)
     setTimeout(() => setCopiedAccount(false), 2000)
   }
